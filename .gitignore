@@ -1,0 +1,4 @@
+# The models are downloaded from the Releases page (README.md); they are too large for Git.
+models/
+*.zip
+__pycache__/

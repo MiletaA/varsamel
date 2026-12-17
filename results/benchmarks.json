@@ -1,0 +1,713 @@
+{
+ "metric": "chrF++ (sacreBLEU 2.5.1, character order 6, word order 2); Serbian mapped to Latin on both sides unless marked native; 95% intervals from a paired bootstrap that resamples whole documents (1,000 draws)",
+ "decoding": "beam search, 4 beams; placeholder check on",
+ "models": {
+  "varsamel": {
+   "FLORES-200 devtest (1,012 sentences)": {
+    "score": 61.97,
+    "compared with": {
+     "Mozilla Firefox Translations": {
+      "score": 61.59,
+      "difference": 0.38,
+      "interval_95": [
+       -0.08,
+       0.83
+      ]
+     },
+     "Meta NLLB-200 54.5B": {
+      "score": 60.14,
+      "difference": 1.83,
+      "interval_95": [
+       1.07,
+       2.61
+      ]
+     },
+     "Old EBL (OPUS-MT + EBL fine-tuning)": {
+      "score": 59.53,
+      "difference": 2.44,
+      "interval_95": [
+       1.9,
+       2.94
+      ]
+     },
+     "Helsinki-NLP OPUS-MT en-sh": {
+      "score": 57.86,
+      "difference": 4.1,
+      "interval_95": [
+       3.47,
+       4.74
+      ]
+     },
+     "Google MADLAD-400 3B": {
+      "score": 57.23,
+      "difference": 4.74,
+      "interval_95": [
+       3.95,
+       5.53
+      ]
+     }
+    }
+   },
+   "FLORES-200 devtest, native Cyrillic": 61.05,
+   "public test inputs by domain, compared with Old EBL": {
+    "all 1,753 public inputs": {
+     "rows": 1753,
+     "Old EBL": 60.05,
+     "varsamel": 63.05,
+     "difference": 2.99,
+     "interval_95": [
+      2.51,
+      3.49
+     ]
+    },
+    "general": {
+     "rows": 300,
+     "Old EBL": 64.54,
+     "varsamel": 67.46,
+     "difference": 2.91,
+     "interval_95": [
+      1.66,
+      4.22
+     ]
+    },
+    "admin": {
+     "rows": 46,
+     "Old EBL": 56.61,
+     "varsamel": 64.0,
+     "difference": 7.38,
+     "interval_95": [
+      4.51,
+      8.69
+     ]
+    },
+    "municipal": {
+     "rows": 39,
+     "Old EBL": 57.64,
+     "varsamel": 62.84,
+     "difference": 5.2,
+     "interval_95": [
+      2.27,
+      8.73
+     ]
+    },
+    "procurement": {
+     "rows": 18,
+     "Old EBL": 66.84,
+     "varsamel": 74.85,
+     "difference": 8.01,
+     "interval_95": [
+      4.83,
+      11.35
+     ]
+    },
+    "news": {
+     "rows": 50,
+     "Old EBL": 60.15,
+     "varsamel": 59.94,
+     "difference": -0.21,
+     "interval_95": [
+      -2.51,
+      2.19
+     ]
+    },
+    "FLORES-200": {
+     "rows": 1012,
+     "Old EBL": 59.53,
+     "varsamel": 61.97,
+     "difference": 2.44,
+     "interval_95": [
+      1.9,
+      2.94
+     ]
+    },
+    "localization": {
+     "rows": 192,
+     "Old EBL": 47.07,
+     "varsamel": 53.12,
+     "difference": 6.05,
+     "interval_95": [
+      4.64,
+      8.57
+     ]
+    },
+    "field / public information": {
+     "rows": 32,
+     "Old EBL": 67.78,
+     "varsamel": 72.64,
+     "difference": 4.86,
+     "interval_95": [
+      1.23,
+      8.78
+     ]
+    },
+    "field / regional public services": {
+     "rows": 32,
+     "Old EBL": 64.92,
+     "varsamel": 72.24,
+     "difference": 7.33,
+     "interval_95": [
+      4.18,
+      10.31
+     ]
+    },
+    "field / engineering and business": {
+     "rows": 32,
+     "Old EBL": 61.36,
+     "varsamel": 63.16,
+     "difference": 1.8,
+     "interval_95": [
+      -0.7,
+      4.2
+     ]
+    }
+   },
+   "software messages": {
+    "Latin": {
+     "messages": 120,
+     "placeholders kept": 120,
+     "Old EBL placeholders kept": 119,
+     "chrF++": 63.13,
+     "Old EBL chrF++": 56.3
+    },
+    "Cyrillic": {
+     "messages": 120,
+     "placeholders kept": 120,
+     "Old EBL placeholders kept": 120,
+     "chrF++": 63.88,
+     "Old EBL chrF++": 58.79
+    }
+   }
+  },
+  "teacher": {
+   "FLORES-200 devtest (1,012 sentences)": {
+    "score": 61.58,
+    "compared with": {
+     "Mozilla Firefox Translations": {
+      "score": 61.59,
+      "difference": -0.0,
+      "interval_95": [
+       -0.48,
+       0.47
+      ]
+     },
+     "Meta NLLB-200 54.5B": {
+      "score": 60.14,
+      "difference": 1.44,
+      "interval_95": [
+       0.71,
+       2.18
+      ]
+     },
+     "Old EBL (OPUS-MT + EBL fine-tuning)": {
+      "score": 59.53,
+      "difference": 2.05,
+      "interval_95": [
+       1.47,
+       2.57
+      ]
+     },
+     "Helsinki-NLP OPUS-MT en-sh": {
+      "score": 57.86,
+      "difference": 3.72,
+      "interval_95": [
+       3.09,
+       4.35
+      ]
+     },
+     "Google MADLAD-400 3B": {
+      "score": 57.23,
+      "difference": 4.35,
+      "interval_95": [
+       3.53,
+       5.14
+      ]
+     }
+    }
+   },
+   "FLORES-200 devtest, native Cyrillic": 60.52,
+   "public test inputs by domain, compared with Old EBL": {
+    "all 1,753 public inputs": {
+     "rows": 1753,
+     "Old EBL": 60.05,
+     "teacher": 62.74,
+     "difference": 2.69,
+     "interval_95": [
+      2.15,
+      3.2
+     ]
+    },
+    "general": {
+     "rows": 300,
+     "Old EBL": 64.54,
+     "teacher": 67.63,
+     "difference": 3.09,
+     "interval_95": [
+      1.98,
+      4.34
+     ]
+    },
+    "admin": {
+     "rows": 46,
+     "Old EBL": 56.61,
+     "teacher": 63.74,
+     "difference": 7.13,
+     "interval_95": [
+      2.98,
+      8.74
+     ]
+    },
+    "municipal": {
+     "rows": 39,
+     "Old EBL": 57.64,
+     "teacher": 62.81,
+     "difference": 5.17,
+     "interval_95": [
+      2.36,
+      8.48
+     ]
+    },
+    "procurement": {
+     "rows": 18,
+     "Old EBL": 66.84,
+     "teacher": 75.09,
+     "difference": 8.25,
+     "interval_95": [
+      4.95,
+      11.72
+     ]
+    },
+    "news": {
+     "rows": 50,
+     "Old EBL": 60.15,
+     "teacher": 59.97,
+     "difference": -0.18,
+     "interval_95": [
+      -2.47,
+      2.25
+     ]
+    },
+    "FLORES-200": {
+     "rows": 1012,
+     "Old EBL": 59.53,
+     "teacher": 61.58,
+     "difference": 2.05,
+     "interval_95": [
+      1.47,
+      2.57
+     ]
+    },
+    "localization": {
+     "rows": 192,
+     "Old EBL": 47.07,
+     "teacher": 51.38,
+     "difference": 4.31,
+     "interval_95": [
+      3.08,
+      6.03
+     ]
+    },
+    "field / public information": {
+     "rows": 32,
+     "Old EBL": 67.78,
+     "teacher": 71.35,
+     "difference": 3.57,
+     "interval_95": [
+      -0.1,
+      7.64
+     ]
+    },
+    "field / regional public services": {
+     "rows": 32,
+     "Old EBL": 64.92,
+     "teacher": 72.93,
+     "difference": 8.02,
+     "interval_95": [
+      4.79,
+      11.37
+     ]
+    },
+    "field / engineering and business": {
+     "rows": 32,
+     "Old EBL": 61.36,
+     "teacher": 62.88,
+     "difference": 1.53,
+     "interval_95": [
+      -1.13,
+      3.99
+     ]
+    }
+   },
+   "software messages": {
+    "Latin": {
+     "messages": 120,
+     "placeholders kept": 120,
+     "Old EBL placeholders kept": 119,
+     "chrF++": 62.66,
+     "Old EBL chrF++": 56.3
+    },
+    "Cyrillic": {
+     "messages": 120,
+     "placeholders kept": 120,
+     "Old EBL placeholders kept": 120,
+     "chrF++": 63.88,
+     "Old EBL chrF++": 58.79
+    }
+   }
+  },
+  "small": {
+   "FLORES-200 devtest (1,012 sentences)": {
+    "score": 61.29,
+    "compared with": {
+     "Mozilla Firefox Translations": {
+      "score": 61.59,
+      "difference": -0.3,
+      "interval_95": [
+       -0.81,
+       0.18
+      ]
+     },
+     "Meta NLLB-200 54.5B": {
+      "score": 60.14,
+      "difference": 1.15,
+      "interval_95": [
+       0.38,
+       1.98
+      ]
+     },
+     "Old EBL (OPUS-MT + EBL fine-tuning)": {
+      "score": 59.53,
+      "difference": 1.76,
+      "interval_95": [
+       1.14,
+       2.33
+      ]
+     },
+     "Helsinki-NLP OPUS-MT en-sh": {
+      "score": 57.86,
+      "difference": 3.43,
+      "interval_95": [
+       2.78,
+       4.07
+      ]
+     },
+     "Google MADLAD-400 3B": {
+      "score": 57.23,
+      "difference": 4.06,
+      "interval_95": [
+       3.23,
+       4.91
+      ]
+     }
+    }
+   },
+   "FLORES-200 devtest, native Cyrillic": 60.46,
+   "public test inputs by domain, compared with Old EBL": {
+    "all 1,753 public inputs": {
+     "rows": 1753,
+     "Old EBL": 60.05,
+     "small": 62.26,
+     "difference": 2.21,
+     "interval_95": [
+      1.71,
+      2.69
+     ]
+    },
+    "general": {
+     "rows": 300,
+     "Old EBL": 64.54,
+     "small": 66.5,
+     "difference": 1.95,
+     "interval_95": [
+      0.68,
+      3.24
+     ]
+    },
+    "admin": {
+     "rows": 46,
+     "Old EBL": 56.61,
+     "small": 63.84,
+     "difference": 7.22,
+     "interval_95": [
+      5.83,
+      7.99
+     ]
+    },
+    "municipal": {
+     "rows": 39,
+     "Old EBL": 57.64,
+     "small": 61.69,
+     "difference": 4.05,
+     "interval_95": [
+      1.97,
+      6.3
+     ]
+    },
+    "procurement": {
+     "rows": 18,
+     "Old EBL": 66.84,
+     "small": 68.81,
+     "difference": 1.97,
+     "interval_95": [
+      -1.47,
+      5.57
+     ]
+    },
+    "news": {
+     "rows": 50,
+     "Old EBL": 60.15,
+     "small": 58.91,
+     "difference": -1.24,
+     "interval_95": [
+      -3.59,
+      1.08
+     ]
+    },
+    "FLORES-200": {
+     "rows": 1012,
+     "Old EBL": 59.53,
+     "small": 61.29,
+     "difference": 1.76,
+     "interval_95": [
+      1.14,
+      2.33
+     ]
+    },
+    "localization": {
+     "rows": 192,
+     "Old EBL": 47.07,
+     "small": 53.18,
+     "difference": 6.11,
+     "interval_95": [
+      4.44,
+      9.2
+     ]
+    },
+    "field / public information": {
+     "rows": 32,
+     "Old EBL": 67.78,
+     "small": 71.24,
+     "difference": 3.46,
+     "interval_95": [
+      -0.09,
+      7.36
+     ]
+    },
+    "field / regional public services": {
+     "rows": 32,
+     "Old EBL": 64.92,
+     "small": 70.92,
+     "difference": 6.0,
+     "interval_95": [
+      3.14,
+      9.34
+     ]
+    },
+    "field / engineering and business": {
+     "rows": 32,
+     "Old EBL": 61.36,
+     "small": 62.67,
+     "difference": 1.31,
+     "interval_95": [
+      -1.35,
+      4.31
+     ]
+    }
+   },
+   "software messages": {
+    "Latin": {
+     "messages": 120,
+     "placeholders kept": 120,
+     "Old EBL placeholders kept": 119,
+     "chrF++": 60.35,
+     "Old EBL chrF++": 56.3
+    },
+    "Cyrillic": {
+     "messages": 120,
+     "placeholders kept": 120,
+     "Old EBL placeholders kept": 120,
+     "chrF++": 62.62,
+     "Old EBL chrF++": 58.79
+    }
+   }
+  }
+ },
+ "reference: NLLB-200 54.5B native Cyrillic chrF++": 59.7,
+ "book and fiction tests": {
+  "fiction, 104 sentences, chrF++ mapped to Latin": {
+   "all 104": {
+    "varsamel": 44.57,
+    "Old EBL": 44.26,
+    "Firefox": 43.35,
+    "teacher": 44.51,
+    "varsamel minus each, interval_95": {
+     "Old EBL": [
+      -1.01,
+      2.63
+     ],
+     "Firefox": [
+      -0.05,
+      2.85
+     ],
+     "teacher": [
+      -0.52,
+      0.62
+     ]
+    }
+   },
+   "authored_test": {
+    "varsamel": 53.77,
+    "Old EBL": 50.51,
+    "Firefox": 52.47,
+    "teacher": 53.84,
+    "varsamel minus each, interval_95": {
+     "Old EBL": [
+      -0.11,
+      7.99
+     ],
+     "Firefox": [
+      -2.73,
+      6.03
+     ],
+     "teacher": [
+      -2.6,
+      2.18
+     ]
+    }
+   },
+   "final_holdout": {
+    "varsamel": 30.46,
+    "Old EBL": 33.02,
+    "Firefox": 29.84,
+    "teacher": 30.97,
+    "varsamel minus each, interval_95": {
+     "Old EBL": [
+      -3.84,
+      -0.39
+     ],
+     "Firefox": [
+      -0.23,
+      2.65
+     ],
+     "teacher": [
+      -2.24,
+      1.89
+     ]
+    }
+   },
+   "fresh_folktale": {
+    "varsamel": 33.29,
+    "Old EBL": 34.62,
+    "Firefox": 32.37,
+    "teacher": 33.27,
+    "varsamel minus each, interval_95": {
+     "Old EBL": [
+      -1.34,
+      -1.34
+     ],
+     "Firefox": [
+      0.91,
+      0.91
+     ],
+     "teacher": [
+      0.02,
+      0.02
+     ]
+    }
+   },
+   "published_test": {
+    "varsamel": 62.95,
+    "Old EBL": 60.79,
+    "Firefox": 61.63,
+    "teacher": 62.8,
+    "varsamel minus each, interval_95": {
+     "Old EBL": [
+      -0.07,
+      6.04
+     ],
+     "Firefox": [
+      -1.61,
+      5.52
+     ],
+     "teacher": [
+      -0.49,
+      0.74
+     ]
+    }
+   },
+   "unseen_folktales": {
+    "varsamel": 29.59,
+    "Old EBL": 30.54,
+    "Firefox": 27.89,
+    "teacher": 29.1,
+    "varsamel minus each, interval_95": {
+     "Old EBL": [
+      -1.52,
+      -0.43
+     ],
+     "Firefox": [
+      1.58,
+      1.75
+     ],
+     "teacher": [
+      -0.21,
+      1.16
+     ]
+    }
+   }
+  },
+  "blind meaning review (Claude, an AI reviewer; system names hidden until all grades were written)": {
+   "Eliade and Freud, 20 sentences": {
+    "varsamel": {
+     "pass": 14,
+     "material error": 1,
+     "miss": 3,
+     "minor": 3
+    },
+    "Firefox": {
+     "pass": 8,
+     "material error": 2,
+     "minor": 8,
+     "miss": 4
+    },
+    "teacher": {
+     "minor": 6,
+     "material error": 2,
+     "pass": 11,
+     "miss": 3
+    },
+    "Old EBL": {
+     "pass": 6,
+     "material error": 7,
+     "minor": 8,
+     "miss": 6
+    }
+   },
+   "literary idioms, 42 sentences": {
+    "varsamel": {
+     "miss": 17,
+     "material error": 3,
+     "minor": 5,
+     "pass": 20
+    },
+    "Old EBL": {
+     "pass": 28,
+     "material error": 7,
+     "miss": 9,
+     "minor": 5
+    },
+    "Firefox": {
+     "miss": 19,
+     "material error": 9,
+     "pass": 18,
+     "minor": 5
+    },
+    "teacher": {
+     "miss": 17,
+     "material error": 2,
+     "minor": 5,
+     "pass": 20
+    }
+   }
+  }
+ }
+}

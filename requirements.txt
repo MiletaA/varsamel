@@ -1,0 +1,5 @@
+# Tested with Python 3.14, torch 2.10.0, transformers 4.57.3, sentencepiece 0.2.1, safetensors 0.8.0.
+torch>=2.1
+transformers>=4.40,<5
+sentencepiece>=0.2
+safetensors>=0.4
